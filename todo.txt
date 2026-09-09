@@ -1,0 +1,5 @@
+- [x] Make Gallery have animation sequence
+- [x] Include images for farm-to-table
+- [] Include images for all menu dishes and special too
+- [] Add in theme swapping based on system pref?
+- [] Fix? Cart - just make it a counter ig
